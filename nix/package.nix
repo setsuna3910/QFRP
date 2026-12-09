@@ -58,7 +58,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "QFRP — SakuraFrp tunnel manager built with Qt6/QML";
-    homepage = "https://github.com/setsuna391/QFRP";
+    homepage = "https://github.com/setsuna3910/QFRP";
     license = lib.licenses.mit;
     platforms = lib.platforms.linux;
     mainProgram = "QML_FRPC";

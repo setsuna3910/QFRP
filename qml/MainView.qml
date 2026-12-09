@@ -2720,7 +2720,7 @@ Item {
                                          Text {
                                              id: ghValue
                                              anchors.fill: parent
-                                             text: "setsuna391/QFRP"
+                                             text: "setsuna3910/QFRP"
                                              color: ghArea.containsMouse ? Theme.cAccentHover : Theme.cAccent
                                              font.pixelSize: 12
                                              font.bold: true
@@ -2735,7 +2735,7 @@ Item {
                                              cursorShape: Qt.PointingHandCursor
                                              onClicked: {
                                                  ghAreaRipple.play()
-                                                 Qt.openUrlExternally("https://github.com/setsuna391/QFRP")
+                                                 Qt.openUrlExternally("https://github.com/setsuna3910/QFRP")
                                              }
                                          }
                                      }
